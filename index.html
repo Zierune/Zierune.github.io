@@ -997,23 +997,23 @@
 /* ══════════════════════════════════════════════════
    CẬP NHẬT MỖI TUẦN
 ══════════════════════════════════════════════════ */
-const WEEK_OF = "7/12 — 13/12 · giờ VN (UTC+7)";
+const WEEK_OF = "14/12 — 20/12 · giờ VN (UTC+7)";
 
 const WEEK_SCHEDULE = [
-  { day:"T.2", date:"7/12",  status:"off",     activity:"",               time:"",      note:"" },
-  { day:"T.3", date:"8/12",  status:"off",     activity:"",               time:"",      note:"" },
-  { day:"T.4", date:"9/12",  status:"stream",  activity:"Apple Crumble",  time:"20:00", note:"" },
-  { day:"T.5", date:"10/12", status:"off",     activity:"",               time:"",      note:"" },
-  { day:"T.6", date:"11/12", status:"stream",  activity:"Ad Infinitum",   time:"20:00", note:"" },
-  { day:"T.7", date:"12/12", status:"off",     activity:"",               time:"",      note:"" },
-  { day:"CN",  date:"13/12", status:"off",     activity:"",               time:"",      note:"" },
+  { day:"T.2", date:"14/12", status:"stream",  activity:"Talk Show",       time:"20:00", note:"" },
+  { day:"T.3", date:"15/12", status:"off",     activity:"",                time:"",      note:"" },
+  { day:"T.4", date:"16/12", status:"stream",  activity:"Scawy Game",      time:"20:00", note:"" },
+  { day:"T.5", date:"17/12", status:"off",     activity:"",                time:"",      note:"" },
+  { day:"T.6", date:"18/12", status:"stream",  activity:"The Floor Above", time:"20:00", note:"" },
+  { day:"T.7", date:"19/12", status:"stream",  activity:"HANDS OVER",      time:"20:00", note:"" },
+  { day:"CN",  date:"20/12", status:"off",     activity:"",                time:"",      note:"" },
 ];
 
 const streamDay = WEEK_SCHEDULE.find(d => d.status === "stream");
 const featured  = streamDay ? {
-  id: 21,
-  date: `thứ Tư, 9/12`,
-  desc: `Tuần này 2 stream, 20:00 (UTC+7).<br>T.4 Apple Crumble · T.6 Ad Infinitum.`,
+  id: 22,
+  date: `thứ Hai, 14/12`,
+  desc: `Tuần này 4 stream, 20:00 (UTC+7).<br>T.2 Talk Show · T.4 Scawy Game<br>T.6 The Floor Above · T.7 HANDS OVER.`,
 } : null;
 
 /* ════════════════════════
